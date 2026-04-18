@@ -1,0 +1,8 @@
+{
+  "name": "SmartPark Morocco",
+  "description": "A smart mobility platform designed to modernize parking management in Moroccan cities, connecting drivers, municipalities, and businesses.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
